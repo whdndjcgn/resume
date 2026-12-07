@@ -3,7 +3,7 @@
 
 ## 關於我 About Me
 
-<img align="right" src="./profile.jpg" width="180" alt="個人照片">
+<img align="right" src="./IMG_7401.JPG" width="180" alt="個人照片">
 
 目前就讀淡江大學大眾傳播學系，熱愛影像創作、攝影、影片剪輯及社群媒體經營。希望透過影像傳遞故事，並持續探索電影製作與數位傳播的可能性。
 
